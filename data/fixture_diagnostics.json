@@ -2,19 +2,19 @@
   "provider": "football-data.org",
   "window_hours": 24,
   "league_results": {
-    "E0": 231,
-    "SP1": 219,
+    "E0": 230,
+    "SP1": 218,
     "I1": 230,
     "D1": 189,
     "F1": 180,
     "N1": 163
   },
   "errors": {},
-  "raw_matches": 1212,
+  "raw_matches": 1210,
   "accepted": 0,
-  "outside_window": 1212,
+  "outside_window": 1210,
   "not_scheduled": 0,
   "invalid_kickoff": 0,
   "qualifying_fixtures": 0,
-  "checked_at": "2026-12-16T00:56:31.017056+00:00"
+  "checked_at": "2026-12-16T06:41:20.637533+00:00"
 }
