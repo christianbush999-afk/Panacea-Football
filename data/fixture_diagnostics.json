@@ -3,18 +3,18 @@
   "window_hours": 24,
   "league_results": {
     "E0": 230,
-    "SP1": 208,
-    "I1": 210,
+    "SP1": 218,
+    "I1": 230,
     "D1": 189,
     "F1": 180,
     "N1": 163
   },
   "errors": {},
-  "raw_matches": 1180,
+  "raw_matches": 1210,
   "accepted": 0,
-  "outside_window": 1180,
+  "outside_window": 1210,
   "not_scheduled": 0,
   "invalid_kickoff": 0,
   "qualifying_fixtures": 0,
-  "checked_at": "2026-12-17T00:40:27.021211+00:00"
+  "checked_at": "2026-12-17T06:42:24.279816+00:00"
 }
