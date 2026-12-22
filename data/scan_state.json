@@ -1,5 +1,5 @@
 {
-  "run_utc": "2026-12-22T13:28:21.983769+00:00",
+  "run_utc": "2026-12-22T22:44:10.439007+00:00",
   "historical_matches": 3292,
   "fixtures_next_72h": 0,
   "modelled_fixtures": 0,
@@ -17,16 +17,16 @@
       "I1": 220,
       "D1": 180,
       "F1": 180,
-      "N1": 155
+      "N1": 55
     },
     "errors": {},
-    "raw_matches": 1163,
+    "raw_matches": 1063,
     "accepted": 0,
-    "outside_window": 1163,
+    "outside_window": 1063,
     "not_scheduled": 0,
     "invalid_kickoff": 0,
     "qualifying_fixtures": 0,
-    "checked_at": "2026-12-22T13:28:18.778639+00:00"
+    "checked_at": "2026-12-22T22:44:06.618078+00:00"
   },
   "note": "Historical backtest measures calibration only. Betting ROI needs archived pre-match bookmaker prices."
 }
