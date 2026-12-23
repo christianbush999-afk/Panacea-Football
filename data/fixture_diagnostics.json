@@ -7,14 +7,14 @@
     "I1": 220,
     "D1": 180,
     "F1": 180,
-    "N1": 55
+    "N1": 155
   },
   "errors": {},
-  "raw_matches": 1063,
+  "raw_matches": 1163,
   "accepted": 0,
-  "outside_window": 1063,
+  "outside_window": 1163,
   "not_scheduled": 0,
   "invalid_kickoff": 0,
   "qualifying_fixtures": 0,
-  "checked_at": "2026-12-22T22:44:06.618078+00:00"
+  "checked_at": "2026-12-23T04:44:49.306726+00:00"
 }
