@@ -1,6 +1,6 @@
 {
-  "run_utc": "2026-12-28T15:32:32.882491+00:00",
-  "historical_matches": 3292,
+  "run_utc": "2026-12-30T23:15:39.676448+00:00",
+  "historical_matches": 3308,
   "fixtures_next_72h": 0,
   "modelled_fixtures": 0,
   "unmodelled_fixtures": 0,
@@ -12,7 +12,7 @@
     "provider": "football-data.org",
     "window_hours": 24,
     "league_results": {
-      "E0": 210,
+      "E0": 200,
       "SP1": 208,
       "I1": 220,
       "D1": 180,
@@ -20,13 +20,13 @@
       "N1": 155
     },
     "errors": {},
-    "raw_matches": 1153,
+    "raw_matches": 1143,
     "accepted": 0,
-    "outside_window": 1153,
+    "outside_window": 1143,
     "not_scheduled": 0,
     "invalid_kickoff": 0,
     "qualifying_fixtures": 0,
-    "checked_at": "2026-12-28T15:32:28.905633+00:00"
+    "checked_at": "2026-12-30T23:15:35.118580+00:00"
   },
   "note": "Historical backtest measures calibration only. Betting ROI needs archived pre-match bookmaker prices."
 }
