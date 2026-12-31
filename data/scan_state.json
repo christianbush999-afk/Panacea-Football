@@ -1,5 +1,5 @@
 {
-  "run_utc": "2026-12-30T23:15:39.676448+00:00",
+  "run_utc": "2026-12-31T04:57:49.283456+00:00",
   "historical_matches": 3308,
   "fixtures_next_72h": 0,
   "modelled_fixtures": 0,
@@ -26,7 +26,7 @@
     "not_scheduled": 0,
     "invalid_kickoff": 0,
     "qualifying_fixtures": 0,
-    "checked_at": "2026-12-30T23:15:35.118580+00:00"
+    "checked_at": "2026-12-31T04:57:44.502578+00:00"
   },
   "note": "Historical backtest measures calibration only. Betting ROI needs archived pre-match bookmaker prices."
 }
